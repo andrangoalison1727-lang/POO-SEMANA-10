@@ -1,0 +1,26 @@
+[
+    {
+        "nombre": "carbon",
+        "codigo": "1200",
+        "precio": 8.0,
+        "categoria": "carbon"
+    },
+    {
+        "nombre": "chcoco",
+        "codigo": "1300",
+        "precio": 2.99,
+        "categoria": "dulce"
+    },
+    {
+        "nombre": "carne",
+        "codigo": "890",
+        "precio": 4.99,
+        "categoria": "carnes"
+    },
+    {
+        "nombre": "pollo",
+        "codigo": "899",
+        "precio": 3.99,
+        "categoria": "carnes"
+    }
+]
